@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:28:47+08:00",
+  "updatedAt": "2026-12-04T15:30:18+08:00",
   "alerts": [
     {
       "id": "37158141600000_20261204152122",
@@ -116,7 +116,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261201_6489888.htm",
       "publishedAt": "2026-12-01T00:00:00+08:00",
-      "fetchedAt": "2026-12-04T15:28:45+08:00",
+      "fetchedAt": "2026-12-04T15:30:16+08:00",
       "region": "全国",
       "crops": [
         "小麦",
@@ -147,7 +147,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202611/t20261127_6489823.htm",
       "publishedAt": "2026-11-27T00:00:00+08:00",
-      "fetchedAt": "2026-12-04T15:28:46+08:00",
+      "fetchedAt": "2026-12-04T15:30:17+08:00",
       "region": "全国",
       "crops": [
         "小麦"
@@ -186,7 +186,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202611/t20261117_6489503.htm",
       "publishedAt": "2026-11-17T00:00:00+08:00",
-      "fetchedAt": "2026-12-04T15:28:47+08:00",
+      "fetchedAt": "2026-12-04T15:30:18+08:00",
       "region": "全国",
       "crops": [
         "油菜"
@@ -220,14 +220,14 @@
       "name": "中央气象台预警",
       "ok": true,
       "count": 8,
-      "ms": 19322,
+      "ms": 21050,
       "error": ""
     },
     {
       "name": "农业农村部动态",
       "ok": true,
       "count": 3,
-      "ms": 4304,
+      "ms": 4724,
       "error": ""
     }
   ]
