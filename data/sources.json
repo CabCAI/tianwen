@@ -1,0 +1,118 @@
+{
+  "updatedAt": "2026-12-04T00:20:28+08:00",
+  "sources": [
+    {
+      "id": "moa",
+      "name": "农业农村部",
+      "org": "中华人民共和国农业农村部",
+      "type": "web",
+      "url": "https://www.moa.gov.cn/",
+      "note": "部级政策、农事部署与生产动态；首页自动抓取部动态栏目。",
+      "enabled": true,
+      "autoUpdate": true,
+      "builtin": true
+    },
+    {
+      "id": "agri",
+      "name": "中国农业农村信息网",
+      "org": "农业农村部信息中心",
+      "type": "web",
+      "url": "https://www.agri.cn/",
+      "note": "最新发布、生产技术意见与专家指导组文章。",
+      "enabled": true,
+      "autoUpdate": true,
+      "builtin": true
+    },
+    {
+      "id": "nmc",
+      "name": "中央气象台",
+      "org": "中国气象局",
+      "type": "web",
+      "url": "https://www.nmc.cn/",
+      "note": "气象灾害预警、农业气象与关键农时农事信息。",
+      "enabled": true,
+      "autoUpdate": true,
+      "builtin": true
+    },
+    {
+      "id": "cma",
+      "name": "中国气象局",
+      "org": "中国气象局",
+      "type": "web",
+      "url": "https://www.cma.gov.cn/",
+      "note": "国家级气象监测、气候预测与灾害风险信息。",
+      "enabled": true,
+      "autoUpdate": false,
+      "builtin": true
+    },
+    {
+      "id": "natesc",
+      "name": "全国农技推广网",
+      "org": "全国农业技术推广服务中心",
+      "type": "web",
+      "url": "http://www.natesc.org.cn/",
+      "note": "全国农技推广服务中心官网；部分网络环境访问受限，可手动加入文章页。",
+      "enabled": true,
+      "autoUpdate": false,
+      "builtin": true
+    },
+    {
+      "id": "gx",
+      "name": "广西壮族自治区农业农村厅",
+      "org": "广西壮族自治区农业农村厅",
+      "type": "web",
+      "url": "http://nynct.gxzf.gov.cn/",
+      "note": "转载全国农技推广网技术意见，页面可直接抓取。",
+      "enabled": true,
+      "autoUpdate": true,
+      "builtin": true
+    },
+    {
+      "id": "sd",
+      "name": "山东省农业农村厅",
+      "org": "山东省农业农村厅",
+      "type": "web",
+      "url": "http://nync.shandong.gov.cn/",
+      "note": "省级农事指导与技术意见；果树冬季管理原文经聊城市农科院转载。",
+      "enabled": true,
+      "autoUpdate": false,
+      "builtin": true
+    },
+    {
+      "id": "lcsnky",
+      "name": "聊城市农业科学院",
+      "org": "聊城市农业科学院",
+      "type": "web",
+      "url": "http://www.lcsnky.com/",
+      "note": "当前农事、实用技术栏目，转载省级技术指导意见。",
+      "enabled": true,
+      "autoUpdate": true,
+      "builtin": true
+    },
+    {
+      "id": "yz",
+      "name": "扬州市农业农村局",
+      "org": "扬州市农业农村局",
+      "type": "web",
+      "url": "http://nyncj.yangzhou.gov.cn/",
+      "note": "农业科技栏目，含畜牧业寒潮低温工作提示。",
+      "enabled": true,
+      "autoUpdate": false,
+      "builtin": true
+    },
+    {
+      "id": "mp-weather",
+      "name": "中国天气",
+      "org": "中国气象局公共气象服务中心",
+      "type": "miniprogram",
+      "url": "",
+      "officialUrl": "https://www.weather.com.cn/",
+      "contentAccess": "wechat-only",
+      "description": "中国气象局官方天气服务小程序，可查看天气预报、气象预警与生活气象信息。",
+      "note": "微信小程序。系统无法自动抓取小程序内容；只自动登记官方入口与介绍，不读取内文。",
+      "enabled": true,
+      "autoUpdate": false,
+      "builtin": true
+    }
+  ]
+}

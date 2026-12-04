@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-04T10:35:00+08:00",
+  "miniprograms": [
+    {
+      "id": "mp-nzjb",
+      "name": "农灾警",
+      "aliases": ["农灾警小程序", "国家级农业气象服务小程序"],
+      "org": "中国气象局",
+      "category": "农业气象灾害预警",
+      "description": "国家级农业气象服务微信小程序，面向农业生产者提供灾害监测、预报、风险评估、预警、农事服务与科普。",
+      "officialUrl": "https://hi.cma.gov.cn/xwzx/mtjj/202510/t20251003_7379332.html",
+      "launchUrl": "https://www.moa.gov.cn/ztzl/ymksn/rmrbbd/202512/t20251203_6479421.htm",
+      "access": "wechat-only",
+      "accessLabel": "微信内使用",
+      "note": "微信小程序不开放网页抓取。本站自动登记官方入口与介绍，不读取小程序内文，也不会要求你粘贴文章；未取得原文前不参与检索。",
+      "searchHint": "微信搜索“农灾警”"
+    },
+    {
+      "id": "mp-weather",
+      "name": "中国天气",
+      "aliases": ["中国天气小程序", "中国天气网小程序"],
+      "org": "中国气象局公共气象服务中心",
+      "category": "天气与气象服务",
+      "description": "中国气象局官方天气服务小程序，可查看天气预报、气象预警与生活气象信息。",
+      "officialUrl": "https://www.weather.com.cn/",
+      "launchUrl": "",
+      "access": "wechat-only",
+      "accessLabel": "微信内使用",
+      "note": "微信小程序不开放网页抓取。本站只自动登记官方入口与介绍，不读取小程序内文；未取得原文前不参与检索。",
+      "searchHint": "微信搜索“中国天气”"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+/* 原文阅读器样式（按需加载） */
+.reader { font-size: 1rem; }
+.reader-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .6rem;
+  color: var(--muted);
+  font-size: .82rem;
+  margin-bottom: .7rem;
+}
+.reader-meta .dot { width: 3px; height: 3px; border-radius: 50%; background: var(--line-strong); }
+.reader-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
+.reader-summary {
+  border-left: 4px solid var(--gold);
+  background: var(--gold-2);
+  border-radius: 10px;
+  padding: .8rem 1rem;
+  margin: 0 0 1rem;
+}
+.reader-summary strong { display: block; font-size: .8rem; color: var(--gold); letter-spacing: .06em; }
+.reader-summary p { margin: .3rem 0 0; }
+.reader-article {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem 1.15rem .4rem;
+}
+.reader-article h3 {
+  margin: 1.1rem 0 .45rem;
+  font-size: 1.06rem;
+  color: var(--green);
+  line-height: 1.5;
+}
+.reader-article h3:first-child { margin-top: .2rem; }
+.reader-article p {
+  margin: 0 0 1rem;
+  text-indent: 2em;
+  line-height: 1.95;
+  letter-spacing: .01em;
+  word-break: break-word;
+}
+.reader-alert-text, .reader-defense {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: .6rem 1.1rem .3rem;
+  margin-bottom: .9rem;
+  background: var(--surface-2);
+}
+.reader-alert-text { border-left: 5px solid var(--red); }
+.reader-defense { border-left: 5px solid var(--green); }
+.reader-alert-text h3, .reader-defense h3 { margin: .5rem 0; font-size: 1rem; color: var(--green); }
+.reader-alert-text p, .reader-defense p { margin: 0 0 .8rem; line-height: 1.9; }
+.reader-defense p { white-space: pre-wrap; }
+.reader-empty { color: var(--muted); font-style: normal; }
+.reader-source {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  padding: .9rem 1rem;
+  border-radius: 12px;
+  background: var(--green-3);
+  font-size: .85rem;
+}
+.reader-no-link { color: var(--muted); }
+@media (max-width: 620px) {
+  .reader-article { padding: .8rem .8rem .2rem; }
+  .reader-article p { text-indent: 0; line-height: 1.85; }
+  .reader-source { flex-direction: column; gap: .35rem; }
+}

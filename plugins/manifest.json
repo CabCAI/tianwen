@@ -1,0 +1,45 @@
+{
+  "name": "田问",
+  "version": "1.0.0",
+  "kernel": "core/kernel.js",
+  "pages": [
+    {
+      "id": "home",
+      "path": "home",
+      "title": "权威农事",
+      "navLabel": "权威农事",
+      "order": 1,
+      "entry": "./home.js",
+      "css": "./home.css",
+      "description": "当前农时权威指导与气象预警"
+    },
+    {
+      "id": "search",
+      "path": "search",
+      "title": "原文检索",
+      "navLabel": "原文检索",
+      "order": 2,
+      "entry": "./search.js",
+      "css": "./search.css",
+      "description": "关键词模糊检索，直达原文与来源"
+    },
+    {
+      "id": "sources",
+      "path": "sources",
+      "title": "来源库",
+      "navLabel": "来源库",
+      "order": 3,
+      "entry": "./sources.js",
+      "css": "./sources.css",
+      "description": "手动加入网页或微信小程序来源"
+    }
+  ],
+  "optionalPlugins": [
+    {
+      "id": "voice",
+      "entry": "./voice.js",
+      "trigger": "语音播报按钮",
+      "description": "Web Speech 语音播报，首次点击才加载"
+    }
+  ]
+}

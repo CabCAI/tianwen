@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f4d36">
+  <title>网页使用说明 · 田问</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/core.css">
+  <style>
+    .help-wrap { width: min(880px, calc(100% - 2rem)); margin: 0 auto; padding: 1.6rem 0 3rem; }
+    .help-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+    .help-top a { font-weight: 700; }
+    .help-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.4rem; margin: 1rem 0; box-shadow: var(--shadow-sm); }
+    .help-card h2 { margin: 0 0 .7rem; color: var(--green); font-size: 1.35rem; }
+    .help-card h3 { margin: 1.1rem 0 .35rem; color: var(--ink); font-size: 1.05rem; }
+    .help-card p, .help-card li { line-height: 1.9; }
+    .help-card ol, .help-card ul { padding-left: 1.4rem; }
+    .help-card li { margin: .35rem 0; }
+    .steps { counter-reset: step; list-style: none; padding-left: 0 !important; }
+    .steps li { position: relative; padding-left: 3rem; margin: .8rem 0 !important; min-height: 2rem; }
+    .steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: .1rem; width: 2rem; height: 2rem; display: grid; place-items: center; background: var(--green); color: #fff8e6; border-radius: 50%; font-weight: 800; }
+    .help-kv { display: grid; grid-template-columns: 8.5rem 1fr; gap: .35rem .8rem; margin: .7rem 0; }
+    .help-kv dt { color: var(--muted); font-weight: 700; }
+    .help-kv dd { margin: 0; }
+    .help-card code { background: var(--surface-3); border-radius: 4px; padding: .08rem .3rem; font-size: .88em; }
+    .help-tip { border-left: 5px solid var(--gold); background: var(--gold-2); border-radius: 10px; padding: .7rem .9rem; margin: .8rem 0; }
+    .help-warn { border-left: 5px solid var(--red); background: var(--red-2); border-radius: 10px; padding: .7rem .9rem; margin: .8rem 0; }
+    .help-footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
+    @media (max-width: 620px) { .help-kv { grid-template-columns: 1fr; } .help-card { padding: 1rem; } }
+    @media print { .site-header, .site-footer, .help-top a { display: none; } body { background: #fff; } .help-card { break-inside: avoid; box-shadow: none; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html#/home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M8 33c7-1 11-5 14-13 1-3 2-6 2-9 3 2 5 5 6 9 1 5 0 9-3 13 5-2 8-6 9-11 2 3 3 6 3 9 0 7-6 12-14 12-7 0-13-4-17-10Z" fill="currentColor"/><path d="M24 46V27M24 35c-4-1-7-3-9-6M24 31c4-1 7-3 9-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text"><strong>田问</strong><small>网页使用说明</small></span>
+      </a>
+      <nav class="main-nav" aria-label="使用说明导航">
+        <a href="./index.html#/home">权威农事</a>
+        <a href="./index.html#/search">原文检索</a>
+        <a href="./index.html#/sources">来源库</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="help-wrap" id="view">
+    <div class="help-top">
+      <div>
+        <p class="page-kicker" style="margin:0;color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:.18em;">USER GUIDE</p>
+        <h1 style="margin:.2rem 0 0;color:var(--green);font-size:clamp(1.8rem,4vw,2.6rem);">网页使用说明</h1>
+      </div>
+      <a class="btn btn-primary" href="./index.html#/home">返回首页 →</a>
+    </div>
+
+    <section class="help-card">
+      <h2>公开链接版说明</h2>
+      <p>如果你是通过 <code>https://用户名.github.io/...</code> 这类公开链接访问，当前是 <strong>GitHub Pages 只读快照版</strong>：</p>
+      <ul>
+        <li>检索、地区筛选、原文阅读、朗读、字号、高对比均可使用；</li>
+        <li>官方数据由 GitHub Actions 每 <strong>20 分钟</strong>尝试抓取并部署一次，可能因官方站点/网络原因延迟；</li>
+        <li>“立即更新”、网页抓取不可用；自定义来源和小程序登记只保存在当前浏览器 localStorage。</li>
+      </ul>
+      <p>如果需要完整的本地能力，请使用 <code>D:\practice\启动田问.bat</code> 的本地版。</p>
+      <p style="font-size:.8rem;color:var(--muted);">公开链接显示 404 时，优先检查：仓库是否为 Public、Settings → Pages 是否选择了 GitHub Actions、仓库根目录是否直接存在 <code>index.html</code>（不要把 <code>github-pages</code> 文件夹整个套在仓库里）。</p>
+    </section>
+
+    <section class="help-card">
+      <h2>本地版：一分钟上手</h2>
+      <p>以下步骤只适用于 <code>D:\practice</code> 本地版；如果你通过公开链接访问，可直接跳过本节，使用页面上的检索、地区筛选和阅读功能。</p>
+      <ol class="steps">
+        <li>双击 <code>D:\practice\启动田问.bat</code>。会弹出一个黑色命令行窗口，并自动打开浏览器。</li>
+        <li>浏览器地址应为 <code>http://127.0.0.1:8787/</code>。如果没自动打开，手动复制这个地址到 Edge 或 Chrome。</li>
+        <li>在“原文检索”里输入关键词（多个词用空格分开），按回车或点“检索原文”。</li>
+        <li>使用结束后，关闭黑色命令行窗口即可停止本地服务。</li>
+      </ol>
+      <div class="help-warn"><strong>不要直接双击 index.html。</strong>本站使用本地服务和按需加载插件，直接双击 HTML 会无法检索。必须通过“启动田问.bat”进入。</div>
+    </section>
+
+    <section class="help-card">
+      <h2>两个主要页面</h2>
+      <h3>① 权威农事</h3>
+      <p>显示当前农时的权威技术意见和中央气象台的气象灾害预警。顶部有“最近更新”时间、原文数、段落数、来源数和预警数。</p>
+      <ul>
+        <li>点“立即更新”会去农业农村部、中央气象台等官方源抓取最新内容；抓取失败会明确显示，继续使用上次缓存。</li>
+        <li>预警可按“寒潮霜冻 / 大风降雪 / 干旱高温 / 其他”筛选；每张卡片都能“查看原文”和“朗读”。</li>
+        <li>权威指导可按作物筛选；点开卡片能看到完整原文段落、发布机构、发布日期和来源链接。</li>
+      </ul>
+      <h3>② 原文检索</h3>
+      <p>只在已入库的原文中查找关键词，不会生成答案。结果按条列出，可切换“按相关度 / 按时间”，也可按来源、作物、时间筛选。</p>
+      <ul>
+        <li>多个关键词用空格分开，例如：<code>小麦 冻害</code>、<code>蔬菜 寒潮</code>、<code>果树 修剪</code>。</li>
+        <li>命中词会在原文中高亮；标题、发布机构、日期、段落数和来源链接都会显示。</li>
+        <li>点“查看原文与来源”打开原文弹层，可“朗读全文”或“复制引用”。</li>
+        <li>没有命中时，页面会明确显示“未找到匹配的权威原文”，不会补写答案。</li>
+      </ul>
+
+      <h3>按地区检索</h3>
+      <p>检索页新增“省 → 市 → 区县”三级联动。选择地区后，结果会保留：</p>
+      <ul>
+        <li><strong>全国适用</strong>的原文；</li>
+        <li>与所选省/市匹配的省级、市级原文；</li>
+        <li>区县级原文按精确区县匹配。</li>
+      </ul>
+      <p>首页也有“按地区”筛选，同时作用于气象预警与权威指导。行政区划数据离线内置（31 个省级行政区，不含港澳台），不联网请求。</p>
+    </section>
+
+    <section class="help-card">
+      <h2>来源库怎么用</h2>
+      <h3>加入一个网页</h3>
+      <ol class="steps">
+        <li>进入“来源库”，在“网页来源”填写网页地址，点“抓取并预览”。</li>
+        <li>系统会显示识别到的标题、日期、字数和正文前几段。核对无误后点“确认入库”。</li>
+        <li>入库后，该网页原文会立即进入检索；可在“我的来源”里重新抓取或删除。</li>
+      </ol>
+      <p>如果只想要一个来源登记、暂时不抓正文，可以点“仅登记，不抓取”。这类来源不会参与检索。</p>
+
+      <h3>加入一个微信小程序</h3>
+      <p>不需要粘贴文章。微信小程序是封闭生态，服务器无法读取其中的内文，但可以把官方入口自动登记到来源库：</p>
+      <ol class="steps">
+        <li>在“来源库”切换到“微信小程序”。</li>
+        <li>输入名称，例如 <code>农灾警</code>，或直接点“农灾警”快捷按钮。</li>
+        <li>系统会自动匹配主办机构、官方介绍和入口，加入来源库。</li>
+        <li>微信未开放内容接口，因此该来源会标记“内容未接入”，在取得原文前不参与检索；这是如实标注，不是抓取失败。</li>
+      </ol>
+      <div class="help-tip"><strong>为什么只登记、不自动抓内文？</strong>小程序内容不对外开放，服务端无法合法、稳定地取得原文。本站不会用名称冒充原文，也不会为了“看起来能搜”而编造内容。农灾警的官方介绍和入口会自动填好，点开即可在微信内使用。</div>
+      <p style="font-size:.8rem;color:var(--muted);">农灾警官方介绍：<a href="https://hi.cma.gov.cn/xwzx/mtjj/202510/t20251003_7379332.html" target="_blank" rel="noopener noreferrer">中国气象局</a> · <a href="https://www.moa.gov.cn/ztzl/ymksn/rmrbbd/202512/t20251203_6479421.htm" target="_blank" rel="noopener noreferrer">农业农村部转载</a></p>
+    </section>
+
+    <section class="help-card">
+      <h2>适老化与无障碍</h2>
+      <dl class="help-kv">
+        <dt>放大字号</dt><dd>点右上角 <code>A+</code> 可切换“标准 / 大 / 特大”，设置会记住；手机上也会显示字号文字。</dd>
+        <dt>高对比</dt><dd>点右上角“高对比”切换黑白高对比配色，适合光线强或视力较弱时使用。</dd>
+        <dt>语音播报</dt><dd>点卡片上的“朗读”，浏览器会用系统中文语音朗读原文。再点“停止朗读”可中断。</dd>
+        <dt>键盘操作</dt><dd>按 <code>/</code> 或 <code>Ctrl+K</code> 可直接跳到检索框；弹层按 <code>Esc</code> 关闭。</dd>
+      </dl>
+      <p>语音播报依赖浏览器和系统语音包。若没有声音，请使用较新的 Edge / Chrome，并在系统设置中安装中文语音。</p>
+    </section>
+
+    <section class="help-card">
+      <h2>“实时更新”到底是什么</h2>
+      <p>本站是本地服务，不建立云端推送，也不会在后台偷偷上传数据。所谓实时更新，是指：</p>
+      <ul>
+        <li>打开首页时，如果缓存超过 10 分钟，会自动向官方源请求一次。</li>
+        <li>页面保持打开时，每 5 分钟检查一次；超过 10 分钟则更新。</li>
+        <li>你也可以随时点“立即更新”。</li>
+        <li>每次更新都会记录更新时间；失败会显示失败来源和错误信息，不会伪造“更新成功”。</li>
+      </ul>
+      <p>当前自动适配的官方源是：<strong>农业农村部动态</strong>、<strong>中央气象台气象灾害预警</strong>。中国气象局、全国农技推广网、地方农业农村部门等已作为来源登记；它们的网页可以在来源库里手动抓取。</p>
+    </section>
+
+    <section class="help-card">
+      <h2>常见问题</h2>
+      <h3>双击 bat 后窗口一闪而过</h3>
+      <p>通常是端口被占用或 PowerShell 被拦截。先确认没有另一个“田问”窗口；仍不行时，在 <code>D:\practice</code> 打开 PowerShell，运行：<code>powershell -NoProfile -ExecutionPolicy Bypass -File .\server.ps1</code>，查看具体报错。</p>
+      <h3>网页抓取失败</h3>
+      <p>可能原因：页面需要登录/验证码、站点禁止抓取、TLS 证书异常、页面超过 3MB、网络中断。换一个公开页面，或把正文复制到“微信小程序 / 手动入库”里。失败时系统不会编造正文。</p>
+      <h3>检索不到想要的词</h3>
+      <p>先试更短的关键词，多个词用空格分开；再放宽“时间”筛选。仍没有，说明当前原文库确实没有这块内容，可以到来源库补充权威网页。零结果本身就是准确结果。</p>
+      <h3>更新后内容变少了</h3>
+      <p>官方站点改版或临时不可用会导致某次抓取失败，页面会保留上次缓存并标出失败来源。可在来源库查看原文，或稍后重试。</p>
+      <h3>手机能打开吗</h3>
+      <p>服务只监听本机 <code>127.0.0.1</code>，默认不对局域网开放。手机不能直接访问。需要移动端时，请把整个文件夹复制到目标电脑，或由维护者另行配置安全的局域网访问。</p>
+    </section>
+
+    <section class="help-card">
+      <h2>数据与隐私</h2>
+      <ul>
+        <li>不需要账号，不上传检索词，不调用生成式 AI，不向第三方发送你的来源库。</li>
+        <li>内置原文在 <code>web/data/corpus.json</code>；实时缓存 <code>web/data/live.json</code>；自定义来源 <code>web/data/custom-library.json</code>。</li>
+        <li>所有服务只在本机运行。原文版权归原发布机构，页面保留来源链接，便于核对。</li>
+        <li>本站不提供诊疗、用药、投资建议；具体生产操作请结合当地农技部门指导和田间实际。</li>
+      </ul>
+    </section>
+
+    <p class="help-footer">田问 · 权威农技原文站 · 说明书版本 1.0 · 如遇问题，先看 <code>README.md</code> 的“常见问题”。</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-principle"><strong>只呈现原文，不生成答案。</strong><p>权威来源原文版权归原发布机构所有。</p></div>
+      <div class="footer-meta"><p><a href="./index.html#/home" style="color:#f1d38c;">返回田问首页</a></p><p>本地服务 · 无账号 · 无云端上传</p></div>
+    </div>
+  </footer>
+</body>
+</html>

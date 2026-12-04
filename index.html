@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN" data-font="normal" data-contrast="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f4d36">
+  <meta name="description" content="田问：权威农技原文确定性检索。只展示权威来源原文，不生成答案，无匹配如实反馈。">
+  <title>田问 · 权威农技原文站</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/core.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">跳到主要内容</a>
+
+  <div class="app-shell">
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#/home" aria-label="田问首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img" focusable="false">
+              <path d="M8 33c7-1 11-5 14-13 1-3 2-6 2-9 3 2 5 5 6 9 1 5 0 9-3 13 5-2 8-6 9-11 2 3 3 6 3 9 0 7-6 12-14 12-7 0-13-4-17-10Z" fill="currentColor"/>
+              <path d="M24 46V27M24 35c-4-1-7-3-9-6M24 31c4-1 7-3 9-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>田问</strong>
+            <small>权威农技原文站</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="主导航"></nav>
+
+        <div class="header-tools" role="group" aria-label="阅读辅助">
+          <div class="font-tool" role="group" aria-label="调整字号">
+            <button type="button" id="font-down" class="icon-btn" aria-label="减小字号" title="减小字号">A−</button>
+            <span id="font-label" class="font-label" aria-live="polite">标准</span>
+            <button type="button" id="font-up" class="icon-btn" aria-label="增大字号" title="增大字号">A+</button>
+          </div>
+          <button type="button" id="contrast-toggle" class="tool-btn" aria-pressed="false" title="切换高对比配色">
+            <span aria-hidden="true">◐</span><span class="tool-label">高对比</span>
+          </button>
+          <button type="button" id="voice-stop" class="tool-btn voice-stop" hidden title="停止语音播报">
+            <span aria-hidden="true">■</span><span class="tool-label">停止朗读</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="view" tabindex="-1" aria-live="polite">
+      <div class="boot-screen" role="status">
+        <div class="boot-mark" aria-hidden="true">田</div>
+        <p>正在装载微内核…</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-principle">
+          <strong>只呈现原文，不生成答案。</strong>
+          <p>本站不做诊疗、用药或投资建议；具体生产操作请结合当地农技部门指导与田间实际。</p>
+        </div>
+        <div class="footer-meta">
+          <p>权威来源：农业农村部、中国农业农村信息网、中央气象台、全国农技推广网及地方农业农村部门等。原文版权归原发布机构所有。</p>
+          <p id="kernel-meta">微内核启动中…</p>
+          <p><a href="./help.html" target="_blank" rel="noopener">网页使用说明</a> · <a href="https://www.moa.gov.cn/" target="_blank" rel="noopener noreferrer">农业农村部</a> · <a href="https://www.nmc.cn/" target="_blank" rel="noopener noreferrer">中央气象台</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal-root" class="modal-root" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="sr-status" class="sr-only" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">本站需要启用 JavaScript 才能进行原文检索。请使用较新的 Edge、Chrome 或微信内置浏览器打开。</div>
+  </noscript>
+
+  <script type="module" src="./core/kernel.js"></script>
+</body>
+</html>
