@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:19:37+08:00",
+  "updatedAt": "2026-12-26T19:51:22+08:00",
   "alerts": [
     {
       "id": "52052641600000_20261226183204",
@@ -116,7 +116,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261225_6490644.htm",
       "publishedAt": "2026-12-25T00:00:00+08:00",
-      "fetchedAt": "2026-12-26T19:19:32+08:00",
+      "fetchedAt": "2026-12-26T19:51:18+08:00",
       "region": "全国",
       "crops": [],
       "tags": [],
@@ -140,7 +140,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261223_6490605.htm",
       "publishedAt": "2026-12-23T00:00:00+08:00",
-      "fetchedAt": "2026-12-26T19:19:33+08:00",
+      "fetchedAt": "2026-12-26T19:51:19+08:00",
       "region": "全国",
       "crops": [
         "小麦",
@@ -181,7 +181,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261221_6490502.htm",
       "publishedAt": "2026-12-21T00:00:00+08:00",
-      "fetchedAt": "2026-12-26T19:19:34+08:00",
+      "fetchedAt": "2026-12-26T19:51:20+08:00",
       "region": "全国",
       "crops": [
         "渔业"
@@ -295,7 +295,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261216_6490358.htm",
       "publishedAt": "2026-12-16T00:00:00+08:00",
-      "fetchedAt": "2026-12-26T19:19:35+08:00",
+      "fetchedAt": "2026-12-26T19:51:20+08:00",
       "region": "全国",
       "crops": [
         "小麦",
@@ -337,7 +337,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261214_6490225.htm",
       "publishedAt": "2026-12-14T00:00:00+08:00",
-      "fetchedAt": "2026-12-26T19:19:36+08:00",
+      "fetchedAt": "2026-12-26T19:51:21+08:00",
       "region": "全国",
       "crops": [
         "畜禽"
@@ -365,7 +365,7 @@
       "sourceType": "official",
       "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261210_6490147.htm",
       "publishedAt": "2026-12-10T00:00:00+08:00",
-      "fetchedAt": "2026-12-26T19:19:37+08:00",
+      "fetchedAt": "2026-12-26T19:51:22+08:00",
       "region": "全国",
       "crops": [
         "渔业"
@@ -549,14 +549,14 @@
       "name": "中央气象台预警",
       "ok": true,
       "count": 8,
-      "ms": 42282,
+      "ms": 69301,
       "error": ""
     },
     {
       "name": "农业农村部动态",
       "ok": true,
       "count": 6,
-      "ms": 8338,
+      "ms": 6159,
       "error": ""
     }
   ]
